@@ -108,7 +108,7 @@ if p.lower() in common_passwords:
     print("Common Password Detected!")
     print("Preferred to choose a less predictable password.")
     score-=2        #Adding a penalty, since the password being entered is common, and can be easily predicted
-    print("Deduction of 2 from the score, since your entered password is common")
+    print("Score reduced by 2 because common passwords are easier to guess.")
     if score<0:
         score=0
 
